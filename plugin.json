@@ -1,0 +1,14 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "usage-statusline",
+  "displayName": "Usage Statusline",
+  "version": "1.0.0",
+  "description": "Persistently displays model usage quota remaining, reset countdown, and context status in the Antigravity CLI bottom status line.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "trent112",
+    "url": "https://github.com/trent112"
+  },
+  "homepage": "https://github.com/trent112/antigravity-usage-statusline",
+  "repository": "https://github.com/trent112/antigravity-usage-statusline"
+}
